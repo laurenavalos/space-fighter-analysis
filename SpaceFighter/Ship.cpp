@@ -1,4 +1,4 @@
-
+#include <iostream>
 #include "Ship.h"
 #include "Level.h"
 
@@ -27,6 +27,8 @@ void Ship::Hit(const float damage)
 
 	m_hitPoints -= damage;
 	if (m_hitPoints > 0) return;
+
+	std::cout << "Your ship was destroyed!" << std::endl;
 
 	GameObject::Deactivate();
 	GetCurrentLevel()->SpawnExplosion(this);

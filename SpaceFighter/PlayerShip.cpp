@@ -6,6 +6,7 @@ void PlayerShip::LoadContent(ResourceManager& resourceManager)
 {
 	ConfineToScreen();
 	SetResponsiveness(0.1);
+	SetSpeed(500);
 
 	m_pTexture = resourceManager.Load<Texture>("Textures\\PlayerShip.png");
 
